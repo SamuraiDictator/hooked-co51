@@ -1,4 +1,4 @@
-
+automatic Script for hooked is the best hooked Script, featuring no cooldown and custom skins. Safe and powerful for all your needs.
 
 
 
